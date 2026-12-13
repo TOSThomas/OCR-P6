@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/thoma/Desktop/OpenClassrooms/P6/code_projet_6/mlruns/1/models/m-fcd24062890b42f58de08272bdb0508d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.8
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-fcd24062890b42f58de08272bdb0508d
+model_size_bytes: 1313942
+model_uuid: m-fcd24062890b42f58de08272bdb0508d
+prompts: null
+run_id: ed49f70a12a240569a407e00380fd05b
+utc_time_created: '2026-12-05 16:25:15.069924'
